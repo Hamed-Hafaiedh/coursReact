@@ -7,7 +7,7 @@ function login(){
     const [erreur,setErreur] = useState({});
 
     function handleSubmit(e){
-        e.preventDefault(); 
+        e.preventDefault();
         const newErreur = {}; // Initialize an empty object to store error messages
         // verfier si l'email est vide ou invalide
         if (email.trim() === "") {
@@ -67,6 +67,7 @@ function login(){
             {erreur.password && <p className="error">{erreur.password}</p>}
         </div>
         <button type="submit">Login</button>
+
     </form>
     );   
 

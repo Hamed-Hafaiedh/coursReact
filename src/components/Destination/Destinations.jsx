@@ -33,7 +33,7 @@ function Destinations() {
   ];
 
   return (
-    <section className={styles.container}>
+    <section className={styles.container} id="destinations">
       <h1 className={styles.title}>Nos destinations</h1>
       <div className={styles.destinations}>
         {destinations.map((destination) => (

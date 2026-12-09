@@ -1,19 +1,27 @@
-# React + Vite
+# Travel agency
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application de réservation de voyages avec un frontend React/Vite et une API Spring Boot.
 
-Currently, two official plugins are available:
+## Frontend
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Prérequis : Node.js et npm.
 
-## React Compiler
+```powershell
+npm install
+npm run dev
+```
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Pour générer le build de production : `npm run build`.
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## Backend
 
-## Expanding the ESLint configuration
+Prérequis : Java 25, PostgreSQL et la base de données `shop`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Depuis la racine du dépôt, configurez le mot de passe PostgreSQL puis démarrez l'API :
+
+```powershell
+$env:DB_PASSWORD = "votre-mot-de-passe"
+.\backend\mvnw.cmd -f backend\pom.xml spring-boot:run
+```
+
+La configuration utilise `DB_PASSWORD` (obligatoire). `DB_URL` et `DB_USERNAME` peuvent aussi être définis ; leurs valeurs par défaut ciblent une base locale `shop` avec l'utilisateur `postgres`.
