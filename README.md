@@ -1,17 +1,18 @@
 # Travel agency
 
-Application de réservation de voyages avec un frontend React/Vite et une API Spring Boot.
+Application de réservation de voyages organisée en deux projets indépendants : le frontend React/Vite dans `frontend/` et l'API Spring Boot dans `backend/`.
 
 ## Frontend
 
-Prérequis : Node.js et npm.
+Prérequis : Node.js et npm. Depuis la racine du dépôt :
 
 ```powershell
+Set-Location frontend
 npm install
 npm run dev
 ```
 
-Pour générer le build de production : `npm run build`.
+Pour générer le build de production, lancez `npm run build` depuis `frontend/`.
 
 ## Backend
 
